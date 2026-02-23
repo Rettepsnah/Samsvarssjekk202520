@@ -1,0 +1,161 @@
+// data.js
+// Inneholder komplett regelverksdata for (EU) 2025/20 med kryssreferanser
+const REGULATION_DATA = {
+    'part-org': [
+        // --- SUBPART GEN ---
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.100", req: "Scope", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.105", req: "Competent authority", crossRefs: ["GM1 ORGH.GEN.105"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.110", req: "Responsibilities of the ground handling organisation", crossRefs: ["Regulation (EU) 2018/1139", "ORGH.DOC.110 (Ground handling manual)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC1 ORGH.GEN.110(a)", req: "Compliance with applicable requirements", crossRefs: ["Annex VII to Regulation (EU) 2018/1139"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.115", req: "Start of operation", crossRefs: ["GM1 ORGH.GEN.115"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.120", req: "Means of compliance", crossRefs: ["Regulation (EU) 2018/1139"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC1 ORGH.GEN.120", req: "Demonstration of compliance", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC2 ORGH.GEN.120", req: "Information and coordination", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.125", req: "Use of industry standards", crossRefs: ["AMC1 ORGH.GEN.125", "AMC2 ORGH.GEN.125", "GM1 ORGH.GEN.125"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC1 ORGH.GEN.125", req: "Use of industry standards and good practices", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC2 ORGH.GEN.125", req: "Objective criteria for industry standards", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.130", req: "Management of changes", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.140", req: "Access", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.145", req: "Provision of documentation for oversight purposes", crossRefs: ["GM1 ORGH.GEN.145"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.150", req: "Findings and corrective actions", crossRefs: ["ORGH.GEN.155 (Safety directives)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC1 ORGH.GEN.150", req: "Findings and corrective actions", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.155", req: "Immediate reaction to a safety problem and safety directives", crossRefs: ["Regulation (EU) 2018/1139 Art. 76(6)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.160", req: "Reporting of safety-related occurrences", crossRefs: ["Regulation (EU) No 376/2014", "ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC1 ORGH.GEN.160(e)", req: "Follow-up of occurences", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.165", req: "Safety reporting system", crossRefs: ["Regulation (EU) No 376/2014"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "AMC", ref: "AMC1 ORGH.GEN.165", req: "Content, usage, characteristics of the safety reporting system", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GEN", type: "IR", ref: "ORGH.GEN.170", req: "Psychoactive substances and medicines", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART MGM ---
+        { subpart: "Subpart MGM", type: "IR", ref: "ORGH.MGM.200", req: "General requirements for the management system", crossRefs: ["ORGH.GEN.155 (Safety directives)", "ORGH.MGM.210 (Personnel)", "ORGH.DEC.100 (Declaration)", "ORGH.GEN.160 (Reporting)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(a)", req: "Small GH organisations", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(b)(2)", req: "Safety management system", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC2 ORGH.MGM.200(b)(2)", req: "SMS for small GH organisations", crossRefs: ["ICAO Annex 19"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC3 ORGH.MGM.200(b)(2)", req: "Safety management documentation", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(b)(2)(i)", req: "Safety policy", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(b)(2)(ii)", req: "Key processes in safety management", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC2 ORGH.MGM.200(b)(2)(ii)", req: "Emergency response plan", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(b)(2)(iii)", req: "Monitoring safety performance", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(b)(2)(iv)", req: "Training and communication on safety and safety culture", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(b)(6)", req: "Compliance monitoring - internal audits", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.200(d)", req: "Integrated management system", crossRefs: ["ISO 9001"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "IR", ref: "ORGH.MGM.201", req: "Information security management system", crossRefs: ["Part-IS.I.OR (Regulation (EU) 2023/203)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "IR", ref: "ORGH.MGM.205", req: "Contracted services or products", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.205", req: "Responsibilities when contracting services", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC2 ORGH.MGM.205", req: "Audits performed third-party auditors", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "IR", ref: "ORGH.MGM.210", req: "Personnel", crossRefs: ["ORGH.TRG (Training)", "ORGH.GEN.170 (Psychoactive substances)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.210", req: "Cumulation of functions", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.210(c)", req: "Responsibilities of the safety management function", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC2 ORGH.MGM.210(c)", req: "Safety manager", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.210(g)(1)", req: "Compliance monitoring function", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.210(j)", req: "Sufficient personnel", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "IR", ref: "ORGH.MGM.215", req: "Facilities", crossRefs: ["AMC1 ORGH.MGM.215"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "AMC", ref: "AMC1 ORGH.MGM.215", req: "Storage of dangerous goods", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart MGM", type: "IR", ref: "ORGH.MGM.220", req: "Software used for the provision of ground handling services", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART DEC ---
+        { subpart: "Subpart DEC", type: "IR", ref: "ORGH.DEC.100", req: "Declaration — general requirements", crossRefs: ["ORGH.DEC.105 (Termination)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DEC", type: "AMC", ref: "AMC1 ORGH.DEC.100", req: "Submitting a declaration", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DEC", type: "IR", ref: "ORGH.DEC.105", req: "Termination of the provision of ground handling services", crossRefs: ["AMC1 ORGH.DEC.105"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DEC", type: "AMC", ref: "AMC1 ORGH.DEC.105", req: "Notification", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART DOC ---
+        { subpart: "Subpart DOC", type: "IR", ref: "ORGH.DOC.100", req: "Documents and records systems", crossRefs: ["ORGH.GEN.140 (Access)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DOC", type: "AMC", ref: "AMC1 ORGH.DOC.100", req: "Documents and records system", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DOC", type: "IR", ref: "ORGH.DOC.105", req: "Record-keeping", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DOC", type: "IR", ref: "ORGH.DOC.110", req: "Ground handling manual", crossRefs: ["ORGH.DOC.100", "Annex II (Part-GH.OPS)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DOC", type: "AMC", ref: "AMC1 ORGH.DOC.110", req: "Ground handling manual", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart DOC", type: "AMC", ref: "AMC1 ORGH.DOC.110(a)", req: "Content of the ground handling manual", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART TRG ---
+        { subpart: "Subpart TRG", type: "IR", ref: "ORGH.TRG.100", req: "Training and assessment programme", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.100", req: "Training and assessment programme", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC2 ORGH.TRG.100", req: "Assessment", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC3 ORGH.TRG.100", req: "Training program for small ground handling organisations", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.100(b)(3)", req: "Training GAP analysis and crediting of previous training", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.100(c)", req: "Training courses by ground handling activity", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC2 ORGH.TRG.100(c)", req: "Safety and SMS training", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC3 ORGH.TRG.100(c)", req: "Training on the operation of equipment, facilities or installations provided by the aerodrome operator", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC4 ORGH.TRG.100(c)", req: "Awareness training on aircraft refuelling/ defuelling", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC5 ORGH.TRG.100(c)", req: "Other training courses", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.100(d)", req: "Ensuring continued competence by applying recurrent training and recurrent assessment", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.100(i)", req: "Trainer and assessor training", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC2 ORGH.TRG.100(i)", req: "Trainers - Qualification and competence", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.100(j)", req: "Evaluation of the training programme", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "IR", ref: "ORGH.TRG.105", req: "Additional requirements related to training", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "IR", ref: "ORGH.TRG.110", req: "Dangerous goods training", crossRefs: ["ICAO Annex 18", "ICAO Doc 9284 (Technical Instructions)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart TRG", type: "AMC", ref: "AMC1 ORGH.TRG.110(a)", req: "Dangerous goods training", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART GSE ---
+        { subpart: "Subpart GSE", type: "IR", ref: "ORGH.GSE.100", req: "Ground support equipment — General requirements", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GSE", type: "IR", ref: "ORGH.GSE.105", req: "Ground support equipment maintenance programme", crossRefs: ["ORGH.MGM.200 (Management system)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GSE", type: "AMC", ref: "AMC1 ORGH.GSE.105", req: "Maintenance programme", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart GSE", type: "IR", ref: "ORGH.GSE.110", req: "Ground support equipment pooling", crossRefs: ["ORGH.GSE.100", "ORGH.GSE.105"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" }
+    ],
+    'part-ops': [
+        // --- GENERAL REQUIREMENTS ---
+        { subpart: "General Requirements", type: "IR", ref: "GH.OPS.005", req: "General responsibilities for the provision of ground handling services", crossRefs: ["Regulation (EU) 2018/1139", "Part-ORGH"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "General Requirements", type: "IR", ref: "GH.OPS.010", req: "Interfaces with other organisations", crossRefs: ["Regulation (EU) No 139/2014 (ADR)", "Regulation (EU) No 965/2012 (Air OPS)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "General Requirements", type: "AMC", ref: "AMC1 GH.OPS.010", req: "Procedures", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "General Requirements", type: "IR", ref: "GH.OPS.020", req: "Handling of dangerous goods", crossRefs: ["ICAO Annex 18", "ICAO Doc 9284 (Technical Instructions)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "General Requirements", type: "IR", ref: "GH.OPS.025", req: "Ground transportation of passengers and crew members by an aerodrome operator", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "General Requirements", type: "IR", ref: "GH.OPS.030", req: "Common language", crossRefs: ["AMC1 GH.OPS.030", "GM1 GH.OPS.030"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "General Requirements", type: "AMC", ref: "AMC1 GH.OPS.030", req: "Language of communication in daily operations", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART 1 - PASSENGER HANDLING ---
+        { subpart: "Subpart 1 - Passenger Handling", type: "IR", ref: "GH.OPS.100", req: "Passenger handling — general requirements", crossRefs: ["Regulation (EU) No 965/2012 (CAT.OP.MPA.155)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 1 - Passenger Handling", type: "AMC", ref: "AMC1 GH.OPS.100", req: "Safety risk mitigation measures for changes in the aircraft's centre of gravity during passenger boarding or disembarkation", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 1 - Passenger Handling", type: "AMC", ref: "AMC2 GH.OPS.100", req: "Passenger handling - Pasengers with reduced mobility", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 1 - Passenger Handling", type: "AMC", ref: "AMC1 GH.OPS.100(b)", req: "Safety risk mitigation measures for passengers on the apron during boarding and disembarkation", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 1 - Passenger Handling", type: "IR", ref: "GH.OPS.105", req: "Control of passengers on the apron", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 1 - Passenger Handling", type: "IR", ref: "GH.OPS.110", req: "Handling of passengers with reduced mobility by an aerodrome operator", crossRefs: ["Regulation (EC) No 1107/2006"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART 2 - BAGGAGE HANDLING ---
+        { subpart: "Subpart 2 - Baggage Handling", type: "IR", ref: "GH.OPS.200", req: "Baggage handling — general requirements", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART 3 - AIRCRAFT SERVICING ---
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.300", req: "Safety on the apron", crossRefs: ["AMC1 GH.OPS.300"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.300(b)(3)", req: "Safety risk mitigation measures for personnel moving around the aircraft during turnaround", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.305", req: "General requirements for the operation of ground support equipment", crossRefs: ["AMC1 GH.OPS.305", "AMC2 GH.OPS.305", "AMC3 GH.OPS.305", "GM1 GH.OPS.305"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.305", req: "Safety risk mitigations measures for the operation of passenger boarding bridges", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC2 GH.OPS.305", req: "Use of a guide person", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC3 GH.OPS.305", req: "Safety risk mitigation measures for the operation of GSE", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.305(b)", req: "Aerodrome movement area chart", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.310", req: "Aircraft refuelling and defuelling", crossRefs: ["AMC1 GH.OPS.310", "AMC2 GH.OPS.310", "GM1 GH.OPS.310"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.310", req: "Interfaces with the aircraft operator and the aerodrome operator", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC2 GH.OPS.310", req: "Interfaces with the aircraft operator and the aerodrome operatør", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.310(b)", req: "Responsibilities of the personnel. Supervision of fuelling operations with passengers on board, boarding or disembarkation", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.320", req: "Potable water servicing", crossRefs: ["AMC1 GH.OPS.320"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.320", req: "Potable water testing, chemical substances and GSE", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.325", req: "Aircraft toilet servicing", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.330", req: "Aircraft exterior cleaning", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "IR", ref: "GH.OPS.335", req: "Aircraft de-icing and anti-icing", crossRefs: ["Regulation (EU) No 965/2012 (CAT.OP.MPA.250)", "ISO 11076"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.335", req: "Applicable industry standards", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC2 GH.OPS.335", req: "Responsibilities of the Ground Handling organisation providing de-icing/ anti-icing services", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC3 GH.OPS.335", req: "De-icing and anti-icing procedures and instructions", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 3 - Aircraft Servicing", type: "AMC", ref: "AMC1 GH.OPS.335(a)", req: "Preparation for the winter season", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART 4 - AIRCRAFT TURNAROUND ---
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.400", req: "Coordination of aircraft turnaround activities", crossRefs: ["GH.OPS.010 (Interfaces)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC1 GH.OPS.400", req: "Coordination of aircraft turnaround activities", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC2 GH.OPS.400", req: "Turnaround coordination function and activities", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.405", req: "Aircraft arrival", crossRefs: ["AMC1 GH.OPS.405"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC1 GH.OPS.405", req: "Inspection of the parking stand", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.410", req: "Aircraft securing on the ground", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.415", req: "Aircraft loading and unloading", crossRefs: ["GH.OPS.020 (Dangerous Goods)", "Regulation (EU) No 965/2012"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC1 GH.OPS.415", req: "Aircraft loading and unloading", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC2 GH.OPS.415", req: "Safety risk mitigation measures for loading and unloading dangerous goods", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.420", req: "Loading supervision", crossRefs: ["AMC1 GH.OPS.420", "GM1 GH.OPS.420"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC1 GH.OPS.420", req: "Loading supervision", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.425", req: "Unit load devices", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.430", req: "Aircraft departure activities", crossRefs: ["AMC1 GH.OPS.430"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC1 GH.OPS.430", req: "Safety risk mitigation measures for pre-departure and departure activities", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.435", req: "Aircraft towing and pushback", crossRefs: ["Regulation (EU) No 923/2012 (SERA)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "AMC", ref: "AMC1 GH.OPS.435", req: "Safety risk mitigation measures", crossRefs: [], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 4 - Aircraft Turnaround", type: "IR", ref: "GH.OPS.440", req: "Communication and phraseology", crossRefs: ["Regulation (EU) No 923/2012 (SERA)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+
+        // --- SUBPART 5 - CARGO AND MAIL HANDLING ---
+        { subpart: "Subpart 5 - Cargo and Mail Handling", type: "IR", ref: "GH.OPS.500", req: "Cargo and mail handling — General requirements", crossRefs: ["Regulation (EU) No 965/2012"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" },
+        { subpart: "Subpart 5 - Cargo and Mail Handling", type: "IR", ref: "GH.OPS.505", req: "Handling of special cargo, other than dangerous goods", crossRefs: ["GH.OPS.500(c)"], status: "", current: "", manualRef: "", comment: "", responsible: "", deadline: "" }
+    ]
+};
