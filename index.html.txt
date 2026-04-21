@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance - (EU) 2025/20</title>
+    
+    <link rel="icon" type="image/png" href="Faviconmodal.png">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="welcomeModal" class="modal-overlay">
+    <div class="modal-content">
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <h2 style="margin: 0;">Samsvarssjekk (EU) 2025/20</h2>
+            <img src="Faviconmodal.png" alt="CAA Norway Logo" style="height: 30px;">
+        </div>
+
+        <p>
+            Dette verktøyet er utformet som et hjelpemiddel og et eksempel på struktur for samsvarssjekk opp mot (EU) 2025/20.
+            <br><br>
+            Det er brukerens ansvar å sørge for at alle relevante lovkrav identifiseres, vurderes og etterleves. Luftfartstilsynet anmoder om at brukeren selv utvikler eller velger et egnet system for fremtidig bruk.
+            <br><br>
+            Har du spørsmål om regelverket, eller tilbakemeldinger på selve verktøyet? Send oss gjerne en henvendelse til Luftfartstilsynet på <a href="mailto:postmottak@caa.no">postmottak@caa.no</a>.
+        </p>
+        <button class="modal-btn" onclick="closeModal()">Jeg forstår - start verktøyet</button>
+    </div>
+</div>
+
+<header>
+    <div class="header-left">
+        <a href="https://www.luftfartstilsynet.no" target="_blank" rel="noopener noreferrer">
+            <img src="logo.png" alt="Logo" class="header-logo">
+        </a>
+        <div class="header-text-wrapper">
+            <h1>Compliance - (EU) 2025/20</h1>
+            <div class="version-text">Version 1.0</div>
+        </div>
+    </div>
+</header>
+
+<div class="tab-container">
+    <div class="tab active" onclick="switchTab('dashboard')">Dashboard</div>
+    <div class="tab" onclick="switchTab('part-org')">Annex I - PART-ORGH <span id="pct-part-org" class="tab-pct">0%</span></div>
+    <div class="tab" onclick="switchTab('part-ops')">Annex II - PART-GH.OPS <span id="pct-part-ops" class="tab-pct">0%</span></div>
+    <div class="tab" onclick="switchTab('follow-up')">Oppfølging <span id="count-action-items" class="tab-badge-red">0</span></div>
+
+    <div style="margin-left: auto; display:flex; align-items:center; gap:8px; padding-bottom: 5px;">
+        <span id="save-indicator">Lagret...</span>
+        <button class="btn btn-green" onclick="document.getElementById('fileInput').click()">📂 Åpne</button>
+        <button class="btn btn-blue" onclick="exportToJSON()">💾 Lagre Fil</button>
+        <button class="btn btn-orange" onclick="generateStatusPDF()">📄 Print Status PDF</button>
+        <button class="btn btn-gray" onclick="exportToCSV()">📊 CSV</button>
+        <button class="btn btn-red" onclick="resetAllData()">🗑️ Nullstill</button>
+        <input type="file" id="fileInput" accept=".json" onchange="importFromJSON(this)" style="display:none;">
+    </div>
+</div>
+
+<div class="content-area">
+    
+    <div id="dashboard" class="tab-content active">
+        
+        <div class="instructions-box">
+            <div class="instructions-header" onclick="toggleInstructions()">
+                <span>ℹ️ Hvordan bruke verktøyet</span>
+                <span id="instruction-arrow">▼</span>
+            </div>
+            <div id="instructions-content" class="instructions-content">
+                <ol class="instructions-list">
+                    <li><strong>Navigasjon:</strong> Velg fanene "Annex I" eller "Annex II" for å se kravene.</li>
+                    <li><strong>Status:</strong> Marker status (OK, Delvis, Avvik, N/A) for hvert punkt.</li>
+                    <li><strong>Handlingsplan:</strong> Punkter med "Delvis" eller "Avvik" krever ansvarlig og frist. Sjekk fanen "Oppfølging" for sammendrag.</li>
+                    <li><strong>Datahåndtering:</strong> 
+                        <ul>
+                            <li><strong>Åpne:</strong> Last inn en tidligere lagret JSON-fil for å fortsette arbeidet.</li>
+                            <li><strong>Lagre Fil:</strong> Laster ned arbeidet ditt som en fil som kan åpnes senere.</li>
+                            <li><strong>CSV:</strong> Eksporterer data til Excel-format.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Print:</strong> Bruk "Print Status PDF" for å generere en statusrapport inkludert dashboard-statistikk og handlingsplan.</li>
+                </ol>
+            </div>
+        </div>
+        
+        <div class="dashboard-main-card">
+            
+            <div class="dash-top-row">
+                <div class="dash-title-group">
+                    <div class="countdown-badge" title="Ikrafttredelse: 27.03.2028">
+                        <span>Regelverket trer i kraft 27.03.2028:</span> 
+                        <span id="weeks-countdown" style="font-weight:900; color:var(--primary-color);">--</span> 
+                        <span>uker igjen</span>
+                    </div>
+                </div>
+
+                <div class="dash-main-progress">
+                    <div class="progress-labels">
+                        <span>Total Fremdrift</span>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div id="progress-bar" style="width:0%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dash-content-grid">
+                
+                <div class="dash-col-visual">
+                    <div class="annex-section-header" style="text-align:center;">Grafisk Fordeling</div>
+                    <div class="chart-wrapper">
+                        <canvas id="statusChart"></canvas>
+                    </div>
+                    
+                    <div class="kpi-container">
+                        <div class="kpi-card kpi-ok">
+                            <div class="kpi-val" id="count-ok">0</div>
+                            <div class="kpi-label">OK</div>
+                        </div>
+                        <div class="kpi-card kpi-partial">
+                            <div class="kpi-val" id="count-partial">0</div>
+                            <div class="kpi-label">Delvis</div>
+                        </div>
+                        <div class="kpi-card kpi-fail">
+                            <div class="kpi-val" id="count-fail">0</div>
+                            <div class="kpi-label">Avvik</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-col-data">
+                    <div class="annex-section-header">Annex I - PART-ORGH</div>
+                    <div id="table-stats-org"></div>
+
+                    <div class="annex-section-header" style="margin-top: 20px;">Annex II - PART-GH.OPS</div>
+                    <div id="table-stats-ops"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="part-org" class="tab-content"></div>
+    <div id="part-ops" class="tab-content"></div>
+    
+    <div id="follow-up" class="tab-content">
+        <h2>Punkter til oppfølging (Avvik & Delvis)</h2>
+        <div id="follow-up-container"></div>
+    </div>
+</div>
+
+<script src="data.js?v=1.0"></script>
+<script src="script.js?v=1.0"></script>
+
+</body>
+</html>
